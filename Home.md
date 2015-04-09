@@ -1,3 +1,5 @@
+![Poulet](http://puu.sh/h7Efp/2ab8042daa.jpg)
+
 # Poulet plugin
 
 Made by https://twitter.com/iperskill
